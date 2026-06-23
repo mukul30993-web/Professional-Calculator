@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.calculator{
+    width:340px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.calculator h2{
+    text-align:center;
+    color:white;
+    margin-bottom:15px;
+}
+
+#display{
+    width:100%;
+    height:60px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    margin-bottom:15px;
+    font-size:24px;
+    text-align:right;
+    padding:10px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+button{
+    height:60px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:20px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.history-panel{
+    width:250px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    color:white;
+}
+
+.history-panel h3{
+    margin-bottom:10px;
+}
+
+#history{
+    list-style:none;
+}
+
+#history li{
+    padding:5px 0;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+.operator{
+    background:#ff9500;
+    color:white;
+}
+
+.equal{
+    background:#00c853;
+    color:white;
+}
+
+.clear{
+    background:#ff3b30;
+    color:white;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #6d5dfc,
+        #244bff,
+        #0f172a
+    );
+
+    overflow:hidden;
+}
+
+.calculator{
+    width:500px;
+    padding:30px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+        0 8px 32px rgba(31,38,135,.37);
+}
+
+
+#display{
+    width:100%;
+    height:120px;
+
+    background:transparent;
+
+    border:none;
+
+    color:white;
+
+    font-size:60px;
+
+    text-align:right;
+}
+
+.number{
+    background:transparent;
+    border:none;
+
+    color:white;
+
+    font-size:42px;
+}
+
+
+.operator-panel{
+    display:flex;
+    flex-direction:column;
+
+    background:rgba(255,255,255,0.15);
+
+    border-radius:25px;
+
+    padding:15px;
+}
+
+.operator{
+    background:transparent;
+
+    border:none;
+
+    color:white;
+
+    font-size:36px;
+
+    margin:10px 0;
+}
